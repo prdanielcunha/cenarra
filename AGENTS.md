@@ -1,5 +1,7 @@
 # CENARRA — AGENTS.md
 
+Para retomar o projeto, consulte [docs/HANDOFF.md](docs/HANDOFF.md). As regras existentes continuam canônicas.
+
 Missão: desenvolver histórias verticais originais, com dramaturgia forte, universo reconhecível e custo incremental zero até nova decisão expressa. Repositório oficial: https://github.com/prdanielcunha/cenarra; branch `main`.
 
 ## Regras permanentes
